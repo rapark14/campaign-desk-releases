@@ -7,6 +7,7 @@ Install it from **OneStop**, or download the setup file from [Releases](../../re
 - **Session start, Run the session, After the session:** last time's recap, tonight's plan and cast, and closing out the notes.
 - **Search (Ctrl+K):** finds people, places and lines of text, and forgives typos.
 - **New notes from forms** that follow the templates in your vault.
+- **Timeline:** the world's history drawn as a line, from the oldest event to today.
 - **Threads and clocks** for what the villains are doing off-screen. Clocks need a calendar exported from fantasy-calendar.com.
 - **Games you play in:** quick capture, open leads, and names with no page yet.
 - **Foundry VTT (optional):** stat blocks and roll tables next to your notes.
