@@ -8,6 +8,9 @@ Install it from **OneStop**, or download the setup file from [Releases](../../re
 - **Search (Ctrl+K):** finds people, places and lines of text, and forgives typos.
 - **New notes from forms** that follow the templates in your vault.
 - **Timeline:** the world's history drawn as a line, from the oldest event to today.
+- **Web:** every note as a dot colored by kind, with lines for the links between them.
+- **Maps:** pins on your own map pictures that open the place, its people or a closer map.
+- **Handouts:** a page for players made from a note, with the secrets taken out. Show it full screen or save it as a picture.
 - **Threads and clocks** for what the villains are doing off-screen. Clocks need a calendar exported from fantasy-calendar.com.
 - **Games you play in:** quick capture, open leads, and names with no page yet.
 - **Foundry VTT (optional):** stat blocks and roll tables next to your notes.
